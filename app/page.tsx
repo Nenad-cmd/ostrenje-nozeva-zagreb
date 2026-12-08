@@ -12,6 +12,7 @@ const baseLines: Line[] = [
   { id: "knife_convex", name: "Oštrenje konveksnog noža (Convex edge)", price: 8, kind: "base" },
   { id: "serrated", name: "Oštrenje nazubljenog noža", price: 6, kind: "base" },
   { id: "scissors_standard", name: "Oštrenje kućanskih škara", price: 4, kind: "base" },
+  { id: "cutlice nipper", name: "Oštrenje manikir kliješta", price: 5, kind: "base" },
   { id: "scissors_tailor", name: "Oštrenje krojačkih škara", price: 6, kind: "base" },
   { id: "scissors_barber_standard", name: "Oštrenje frizerskih škara (klasični rub)", price: 8, kind: "base" },
   { id: "mesarska sjekira", name:"Oštrenje mesarske sjekire",price: 8,kind: "base" }, 
